@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《労際虚労門》轉錄（京都大学附属図書館 富士川文庫，嘉永元年寫本） / Rōsai kyorōmon, an 1848 manuscript in the Fujikawa Collection at Kyoto University Library",
+  "title": "《労際虚労門》轉錄(京都大学附属図書館 富士川文庫,嘉永元年寫本) / Rōsai kyorōmon, an 1848 manuscript in the Fujikawa Collection at Kyoto University Library",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -22,6 +22,31 @@
       ],
       "doi": "10.82748/rb00005813",
       "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005813"
+    }
+  ],
+  "keywords": [
+    "醫學史",
+    "日本史",
+    "江戶時代",
+    "日本醫學",
+    "寫本",
+    "富士川文庫",
+    "虛勞",
+    "労際虚労門",
+    "History of Medicine",
+    "Japanese history",
+    "Edo period",
+    "Japanese medicine",
+    "Manuscript studies",
+    "Fujikawa Collection",
+    "Rōsai kyorōmon"
+  ],
+  "doi": "10.5281/zenodo.25650674",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25650673",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }

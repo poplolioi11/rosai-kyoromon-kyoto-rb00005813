@@ -25,3 +25,17 @@ Rōsai kyorōmon, attributed in the catalogue to 井並顕菴, discusses debilit
 Find p017-c011 in document.json and inspect the alternative readings for 五. Follow the page id to the source canvas. Offsets refer to the unpunctuated field text before any separately stored marks are inserted.
 
 [京都大学附属図書館所蔵『労際虚労門』](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005813)
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與引用 / Version and citation
+
+引用本次轉錄請使用 [v0.2.0 版本 DOI](https://doi.org/10.5281/zenodo.25650674)。查閱同一作品的歷次版本，請使用[全版本 DOI](https://doi.org/10.5281/zenodo.25650673)。
+
+Cite [v0.2.0](https://doi.org/10.5281/zenodo.25650674) for this transcription. The [series DOI](https://doi.org/10.5281/zenodo.25650673) links all versions.
+
+封包內的校驗清單適用於 [GitHub 固定發行包](https://github.com/poplolioi11/rosai-kyoromon-kyoto-rb00005813/releases/tag/v0.2.0)和 Zenodo 的同一份 ZIP。主分支的說明與引用資料會隨封存資訊更新。
+
+The checksums in the release apply to the identical ZIP on GitHub and Zenodo. Documentation and citation metadata on the main branch may be updated after archiving.
+
+<!-- ancient-archive-citation:end -->
